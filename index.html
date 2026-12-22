@@ -19,7 +19,7 @@
 <link rel="alternate" hreflang="fr" href="https://feedblock.app/fr/">
 <link rel="alternate" hreflang="x-default" href="https://feedblock.app/">
 <link rel="icon" href="/favicon.svg">
-<link rel="stylesheet" href="/style.css?v=202611091512">
+<link rel="stylesheet" href="/style.css?v=202612200115">
 <script>try{if(!localStorage.getItem('lang')&&/^fr\b/i.test(navigator.language||''))location.replace('/fr/')}catch(e){}</script>
 </head>
 <body>
@@ -39,17 +39,17 @@
  </div>
  <div class="phones">
   <div class="demo" id="demo" role="img" aria-label="FeedBlock block screen on Instagram: a long press on the hourglass opens the feed for a limited time">
-   <img class="fil" src="/fil.jpg" alt="" draggable="false" style="visibility:hidden">
-   <img class="mask" src="/masque.jpg" alt="" draggable="false">
-   <div class="count"><span class="cw"><span class="ct">Accès au fil · Reste 15 min</span><i class="track"><b></b></i></span></div>
-   <div class="pill"><small>Restant</small><span class="pt">15:00</span></div>
+   <img class="fil" src="/fil-en.jpg" alt="" draggable="false" style="visibility:hidden">
+   <img class="mask" src="/masque-en.jpg" alt="" draggable="false">
+   <div class="count"><span class="cw"><span class="ct">Feed access · 15 min left</span><i class="track"><b></b></i></span></div>
+   <div class="pill"><small>Left</small><span class="pt">15:00</span></div>
    <div class="hold" id="hold" aria-label="Feed access"></div>
   </div>
-  <div class="hint">Preview of an app protected by FeedBlock (in French)<br>Press and hold <span class="hg"><img src="/icons/ic_free_time.svg" alt="the hourglass"></span> to open the feed</div>
+  <div class="hint">Preview of an app protected by FeedBlock<br>Press and hold <span class="hg"><img src="/icons/ic_free_time.svg" alt="the hourglass"></span> to open the feed</div>
  </div>
  <script>
  // Démonstration lancée par l'utilisateur (comme dans l'application) : maintenir le sablier 5 s ouvre le fil 15 min ;
- // ici le fil se referme après quelques secondes pour pouvoir recommencer. Positions relevées sur les captures 1080 x 2312.
+ // ici le fil se referme après quelques secondes pour pouvoir recommencer. Positions relevées sur les captures 1264 x 2728.
  (function(){
   const d=document.getElementById('demo'),mask=d.querySelector('.mask'),fil=d.querySelector('.fil'),count=d.querySelector('.count'),ct=d.querySelector('.ct'),
    track=d.querySelector('.track'),fill=track.firstChild,pill=d.querySelector('.pill'),pt=d.querySelector('.pt'),
@@ -60,7 +60,7 @@
   function reset(){
    cancelAnimationFrame(raf);state='idle';d.classList.remove('pressing','open');
    mask.style.opacity=1;count.style.opacity=1;pill.style.visibility='hidden';
-   ct.textContent='Accès au fil · Reste 15 min';ct.classList.remove('on');track.style.visibility='hidden';fill.style.transform='scaleX(0)';
+   ct.textContent='Feed access · 15 min left';ct.classList.remove('on');track.style.visibility='hidden';fill.style.transform='scaleX(0)';
    // Fil caché sous l'écran bloqué une fois recouvert : ses bords se voyaient autour du téléphone agrandi.
    setTimeout(()=>{if(state==='idle')fil.style.visibility='hidden';},800);
   }
@@ -73,7 +73,7 @@
   function down(e){
    if(state!=='idle')return;e.preventDefault();state='pressing';d.classList.add('pressing');
    ct.classList.add('on');track.style.visibility='visible';const t0=performance.now();
-   (function step(){const k=Math.min(1,(performance.now()-t0)/5000);ct.textContent='Accès au fil dans '+Math.max(1,Math.ceil(5-k*5));fill.style.transform='scaleX('+k+')';
+   (function step(){const k=Math.min(1,(performance.now()-t0)/5000);ct.textContent='Feed access in '+Math.max(1,Math.ceil(5-k*5));fill.style.transform='scaleX('+k+')';
     if(k>=1)open();else raf=requestAnimationFrame(step);})();
   }
   function up(){if(state==='pressing')reset();}
@@ -129,7 +129,7 @@
  <div class="plans">
   <div class="plan">
    <h3>Free</h3><div class="price">Free (no time limit)</div>
-   <ul><li>1 protected app</li><li>Limited feed access (1 hour a day)</li><li>Statistics</li></ul>
+   <ul><li>1 protected app</li><li>Limited feed access</li><li>Statistics</li></ul>
   </div>
   <div class="plan pro">
    <h3>Pro</h3><div class="price">€2.99 a month or €23.88 a year (€1.99/month)</div>

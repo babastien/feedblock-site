@@ -19,7 +19,7 @@
 <link rel="alternate" hreflang="fr" href="https://feedblock.app/fr/">
 <link rel="alternate" hreflang="x-default" href="https://feedblock.app/">
 <link rel="icon" href="/favicon.svg">
-<link rel="stylesheet" href="/style.css?v=202611091512">
+<link rel="stylesheet" href="/style.css?v=202612200115">
 </head>
 <body>
 <div class="wrap">
@@ -38,8 +38,8 @@
  </div>
  <div class="phones">
   <div class="demo" id="demo" role="img" aria-label="Écran de blocage de FeedBlock sur Instagram : un appui long sur le sablier ouvre le fil pour un temps limité">
-   <img class="fil" src="/fil.jpg" alt="" draggable="false" style="visibility:hidden">
-   <img class="mask" src="/masque.jpg" alt="" draggable="false">
+   <img class="fil" src="/fil.jpg?v=9" alt="" draggable="false" style="visibility:hidden">
+   <img class="mask" src="/masque.jpg?v=8" alt="" draggable="false">
    <div class="count"><span class="cw"><span class="ct">Accès au fil · Reste 15 min</span><i class="track"><b></b></i></span></div>
    <div class="pill"><small>Restant</small><span class="pt">15:00</span></div>
    <div class="hold" id="hold" aria-label="Accès au fil"></div>
@@ -48,7 +48,7 @@
  </div>
  <script>
  // Démonstration lancée par l'utilisateur (comme dans l'application) : maintenir le sablier 5 s ouvre le fil 15 min ;
- // ici le fil se referme après quelques secondes pour pouvoir recommencer. Positions relevées sur les captures 1080 x 2312.
+ // ici le fil se referme après quelques secondes pour pouvoir recommencer. Positions relevées sur les captures 1264 x 2728.
  (function(){
   const d=document.getElementById('demo'),mask=d.querySelector('.mask'),fil=d.querySelector('.fil'),count=d.querySelector('.count'),ct=d.querySelector('.ct'),
    track=d.querySelector('.track'),fill=track.firstChild,pill=d.querySelector('.pill'),pt=d.querySelector('.pt'),
@@ -128,7 +128,7 @@
  <div class="plans">
   <div class="plan">
    <h3>Free</h3><div class="price">Gratuit (sans limite de durée)</div>
-   <ul><li>1 application protégée</li><li>Accès limité au fil (1 h par jour)</li><li>Statistiques</li></ul>
+   <ul><li>1 application protégée</li><li>Accès limité au fil</li><li>Statistiques</li></ul>
   </div>
   <div class="plan pro">
    <h3>Pro</h3><div class="price">2,99 € par mois ou 23,88 € par an (soit 1,99 €/mois)</div>
